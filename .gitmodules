@@ -42,3 +42,7 @@
 	path = google_rust_skills
 	url = https://github.com/google/rust-skills.git
 	branch = main
+[submodule "actionbook_rust_skills"]
+	path = actionbook_rust_skills
+	url = https://github.com/actionbook/rust-skills.git
+	branch = main
