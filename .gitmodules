@@ -38,3 +38,7 @@
 	path = morganlinton_beautifulrust
 	url = https://github.com/morganlinton/BeautifulRust.git
 	branch = main
+[submodule "google_rust_skills"]
+	path = google_rust_skills
+	url = https://github.com/google/rust-skills.git
+	branch = main
