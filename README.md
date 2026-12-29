@@ -11,16 +11,19 @@
 | 目录 | 上游仓库 | skills | 说明 |
 | --- | --- | --- | --- |
 | `anthropics_skills` | anthropics/skills | 19 | Anthropic 官方：docx / pptx / pdf / xlsx / skill-creator 等 |
-| `mattpocock_skills` | mattpocock/skills | 39 | 工程实践（TDD、code-review、diagnosing-bugs 等）、写作、效率 |
+| `mattpocock_skills` | mattpocock/skills | 40 | 工程实践（TDD、code-review、diagnosing-bugs 等）、写作、效率 |
 | `vercel_labs_agent_skills` | vercel-labs/agent-skills | 9 | React / Next.js 最佳实践、Vercel 部署、设计规范 |
 | `gpui-kit` | longbridge/gpui-kit | 2 | GPUI Kit 桌面应用开发与设计规范 |
 | `longbridge_nsh` | longbridge/nsh | 2 | nsh 框架开发与设计规范 |
 | `googlechrome_modern_web_guidance` | GoogleChrome/modern-web-guidance | 2 | 现代 Web 指南、Chrome 扩展 |
 | `agents365_ai_drawio_skill` | Agents365-ai/drawio-skill | 1 | Draw.io 绘图 |
 | `cathrynlavery_diagram_design` | cathrynlavery/diagram-design | 1 | 架构图 / 流程图等图形设计 |
+| `actionbook_rust_skills` | actionbook/rust-skills | 38 | Rust 开发（元认知框架、领域技能、Rust 工具链） |
+| `morganlinton_beautifulrust` | morganlinton/BeautifulRust | 3 | 地道 Rust：最佳实践 / 代码审查 / 语言移植 |
+| `google_rust_skills` | google/rust-skills | 2* | Google Rust skills：unsafe Rust 审查，*skill 位于仓库根目录（不在 `skills/` 下） |
 | `voltagent_awesome_design_md` | VoltAgent/awesome-design-md | — | 84 份按站点整理的 `DESIGN.md` 设计系统，**不含 `SKILL.md`**，不参与链接 |
 
-子模块内共 75 个可挂载 skill，另有 1 个本地索引 skill（`skills/ai-content-index`）。判断标准：**目录内有 `SKILL.md` 即为一个 skill，目录名即 skill 名**；上游可能带二级分类（如 `mattpocock_skills/skills/engineering/<skill>`），扫描 2 层足够。
+子模块内共 117 个可挂载 skill（`skills/` 下；另有 `google_rust_skills` 的 2 个 skill 位于仓库根目录、不在 `skills/` 下），另有 1 个本地索引 skill（`skills/ai-content-index`）。判断标准：**目录内有 `SKILL.md` 即为一个 skill，目录名即 skill 名**；上游可能带二级分类（如 `mattpocock_skills/skills/engineering/<skill>`），扫描 2 层足够。
 
 ```text
 mySkills/
