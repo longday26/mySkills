@@ -23,7 +23,7 @@
 | `google_rust_skills` | google/rust-skills | 2* | Google Rust skills：unsafe Rust 审查，*skill 位于仓库根目录（不在 `skills/` 下） |
 | `voltagent_awesome_design_md` | VoltAgent/awesome-design-md | — | 84 份按站点整理的 `DESIGN.md` 设计系统，**不含 `SKILL.md`**，不参与链接 |
 
-子模块内共 117 个可挂载 skill（`skills/` 下；另有 `google_rust_skills` 的 2 个 skill 位于仓库根目录、不在 `skills/` 下），另有 1 个本地索引 skill（`skills/ai-content-index`）。判断标准：**目录内有 `SKILL.md` 即为一个 skill，目录名即 skill 名**；上游可能带二级分类（如 `mattpocock_skills/skills/engineering/<skill>`），扫描 2 层足够。
+子模块内共 117 个可挂载 skill（`skills/` 下；另有 `google_rust_skills` 的 2 个 skill 位于仓库根目录、不在 `skills/` 下），另有 2 个本地 skill（`skills/ai-content-index` 索引 skill、`skills/agent-project-bootstrap` 项目初始化 skill）。判断标准：**目录内有 `SKILL.md` 即为一个 skill，目录名即 skill 名**；上游可能带二级分类（如 `mattpocock_skills/skills/engineering/<skill>`），扫描 2 层足够。
 
 ```text
 mySkills/
@@ -33,6 +33,7 @@ mySkills/
 │   └── tmp-task.yml              # 一次性修复脚本（历史遗留）
 ├── <子模块>/skills/[<分类>/]<skill>/SKILL.md
 ├── skills/ai-content-index/      # 本地索引 skill（非子模块）
+├── skills/agent-project-bootstrap/  # 本地项目初始化 skill（非子模块）
 ├── .gitmodules
 └── README.md
 ```
